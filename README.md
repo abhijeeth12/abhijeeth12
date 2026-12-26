@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1F2937,50:2563EB,100:06B6D4&text=Abhijeeth%20Chandragi&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=B.Tech%20CSE-DSA%20%40%20IIIT%20Nagpur%20%2727%20%E2%80%A2%20ICPC%20Regionalist%20%E2%80%A2%20Backend%20%7C%20AI%20Systems&descSize=16&descAlignY=65" alt="Abhijeeth Chandragi" />
+  <img src="./banner.svg" alt="Abhijeeth Chandragi" />
 </p>
 
 ---
@@ -8,7 +8,7 @@
 
 - 🎓 Final-year **B.Tech CSE (Data Science & Analytics)** undergraduate at **IIIT Nagpur** (`CGPA: 8.06/10`, graduating **May 2027**)
 - 🏆 **ICPC 2026 Regionalist** (Mathura Regionals, `#457` India Preliminary) • **Amazon ML Summer School 2025 Scholar** (Top `5%` nationwide)
-- 🧠 Core Member, **DotSlash CP Club (IIIT Nagpur)** — organized CodeFiesta 2025 (`500+` participants) and mentored `20+` juniors
+- 🧠 Core Member, **DotSlash CP Club (IIIT Nagpur)**: organized CodeFiesta 2025 (`500+` participants) and mentored `20+` juniors
 - 🛠️ Building **AI/RAG systems**, **high-throughput backend engines**, and **production-readiness tooling for AI coding agents**
 - 🤝 Open to **Winter 2027 6-month internships** (Jan–Jun 2027) and **2027 New Grad SDE / Backend / AI Systems roles**
 
@@ -38,7 +38,7 @@
 
 | Project | Focus & Highlight | Stack | Links |
 |---|---|---|---|
-| **igotchu** *(12★)* | Zero-dependency engineering guardian & Node.js CLI installer with **198 checks**, SARIF 2.1.0 export, and blind adversarial verification | Python 3.9+, Node.js, Playwright | [Repository](https://github.com/abhijeeth12/igotchu) |
+| **igotchu** *(12★)* | Zero-dependency engineering guardian & Node.js CLI installer with **218 checks across 12 domains**, SARIF 2.1.0 export, and blind adversarial verification | Python 3.9+, Node.js, Playwright | [Repository](https://github.com/abhijeeth12/igotchu) |
 | **StudySpaceLLM** | Live hybrid graph-vector RAG research workspace (`Qdrant`, `BM25`, `HyDE`, `PageRank`, `Cohere Rerank`) with `~0.05ms` NumPy RAM cache inside `512MB` container budget | Python, FastAPI, Qdrant, PostgreSQL, React 19 | [Live App](https://www.studyspacellm.tech/) |
 | **Zenvy** | Collaborative group ordering platform with **15-model Prisma schema**, atomic wallet debits (`$transaction`), minor-unit fee splitting, & idempotent Razorpay webhooks | TypeScript, React 18, Fastify 4, Prisma, PostgreSQL | [Live App](https://zenvy-xi.vercel.app/) · [Repository](https://github.com/abhijeeth12/Zenvy) |
 | **TradeSync-Engine** | Concurrent Java 21 post-trade reconciliation & FIFO ledger benchmarked at **11,806 trades/sec** (`P50 12µs`, `P99 234µs` across 20 producer threads) | Java 21, Javalin, PostgreSQL, HikariCP, Docker | [Repository](https://github.com/abhijeeth12/TradeSync-Engine) |
@@ -74,11 +74,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhijeeth12&show_icons=true&theme=dark&hide_border=false&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=abhijeeth12&show_icons=true&theme=dark&hide_border=false&include_all_commits=true" alt="GitHub Stats" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=abhijeeth12&theme=dark&hide_border=false" alt="GitHub Streak" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhijeeth12&theme=dark&hide_border=false&include_all_commits=true&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abhijeeth12&theme=dark&hide_border=false&include_all_commits=true&layout=compact" alt="Top Languages" />
 </p>
 
 <p align="center">
